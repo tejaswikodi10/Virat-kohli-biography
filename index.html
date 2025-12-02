@@ -1,55 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration Form </title>
+    <title>Registration Form</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #3b8d99, #6b6b83, #aa4b6b);
+        }
+
+        .form {
+            margin: 5% auto;
+            width: 40%;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: black;
+        }
+
+        .title {
+            font-size: 20px;
+            font-weight: bold;
+            color: black;
+            margin-bottom: 6px;
+        }
+
+        .form-group {
+            margin: 15px 0;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="number"],
+        select {
+            width: 90%;
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #0f0e0e;
+            outline: none;
+        }
+
+        input[type="file"] {
+            margin-top: 10px;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            margin: 10px 0;
+        }
+
+        button {
+            background: black;
+            color: white;
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #000000;
+        }
+    </style>
+
 </head>
 
-<form>
-    <h1>Register</h1>
-    Name: <br>
-    <input type="text"><br><br>
+<body>
 
-    Email: <br>
-    <input type="email"><br><br>
+    <form class="form">
+        <h1>Register</h1>
 
-    Password: <br>
-    <input type="password"><br><br>
+        <p class="title">Name :</p>
+        <div class="form-group">
+            <input type="text" name="name">
+        </div>
 
-    Confirm Password: <br>
-    <input type="password"><br><br>
+        <p class="title">Email :</p>
+        <div class="form-group">
+            <input type="email" name="email">
+        </div>
 
-    Mobile Number: <br>
-    <input type="text"><br><br>
+        <p class="title">Password :</p>
+        <div class="form-group">
+            <input type="password" name="password">
+        </div>
 
-    Gender: <br>
-    <input type="radio" name="Gender"> Male
-    <input type="radio" name="Gender"> Female<br><br>
+        <p class="title">Confirm Password :</p>
+        <div class="form-group">
+            <input type="password" name="confirm-password">
+        </div>
 
-    Education: <br>
-    <input type="checkbox"> 10th
-    <input type="checkbox"> 12th
-    <input type="checkbox"> Diploma
-    <input type="checkbox"> Btech<br><br>
+        <p class="title">Mobile Number :</p>
+        <div class="form-group">
+            <input type="number" name="number">
+        </div>
 
-    Profile Picture: <br>
-    <input type="file"><br><br>
+        <p class="title">Gender :</p>
+        <div class="radio-group">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+        </div>
 
-    City: <br>
-    <select>
-        <option>Select City</option>
-        <option>Hyderabad</option>
-        <option>Visakhapatnam</option>
-        <option>Vijayawada</option>
-        <option>Bangalore</option>
-    </select><br><br>
+        <p class="title">Education :</p>
+        <div class="checkbox-group">
+            <label><input type="checkbox"> 10th</label>
+            <label><input type="checkbox"> 12th</label>
+            <label><input type="checkbox"> Diploma</label>
+            <label><input type="checkbox"> B.Tech</label>
+        </div>
 
-    <a href="login.html">
-        <button type="button">Register</button>
-    </a>
+        <p class="title">Profile Picture :</p>
+        <div class="form-group">
+            <input type="file">
+        </div>
 
-</form>
+        <p class="title">City :</p>
+        <div class="form-group">
+            <select>
+                <option>Select City</option>
+                <option>Hyderabad</option>
+                <option>Visakhapatnam</option>
+                <option>Vijayawada</option>
+                <option>Bangalore</option>
+            </select>
+        </div>
+
+        <a href="login.html">
+            <button type="button">Register</button>
+        </a>
+    </form>
 
 </body>
+
 </html>

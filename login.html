@@ -1,25 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login </title>
+    <title>Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #96e6f3, #7878ea, #db4ae8);
+        }
+
+        .login-container {
+            width: 30%;
+            margin: 7% auto;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        h2 {
+            color: black;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 15px;
+            color: black;
+            display: block;
+            text-align: left;
+            margin: 10px 0 5px 2px;
+        }
+
+        input[type="email"],
+        input[type="password"] {
+            width: 95%;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .forgot {
+            display: block;
+            text-align: right;
+            margin-top: 8px;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: black;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: black;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #222;
+        }
+    </style>
+
 </head>
+
 <body>
-    <form >
 
-    Email: <br>
-    <input type="email" name="email"><br><br>
+    <div class="login-container">
+        <h2>Login</h2>
 
-    Password: <br>
-    <input type="password" name="password"><br><br>
+        <form>
+            <label>Email</label>
+            <input type="email" name="email">
 
-</form>
+            <label>Password</label>
+            <input type="password" name="password">
 
-<a href="#">Forgot Password?</a><br><br>
-<a href="biography.html">
-        <button type="button">Login</button>
-    </a>
+            <a href="#" class="forgot">Forgot Password?</a>
+
+            <a href="biography.html">
+                <button type="button">Login</button>
+            </a>
+        </form>
+    </div>
+
 </body>
-</html>
 
+</html>
